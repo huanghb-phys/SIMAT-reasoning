@@ -1,0 +1,20 @@
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# LaTeX 构建产物
+*.aux
+*.toc
+*.synctex.gz
+
+# 临时文件
+*.tmp
